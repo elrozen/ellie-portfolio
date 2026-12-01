@@ -3,3 +3,4 @@
 * The beach
 * Drinking coffee
 
+[home page](./index.md)
