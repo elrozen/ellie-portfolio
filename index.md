@@ -1,7 +1,8 @@
 This is my portfolio that i am making in lab 10
 
-> [!WARNING]
-> proceed with caution
+> ⚠️ **Warning**
+>
+> Proceed with caution.
 
 very important data here:
 [top secret data](./aboutme.md)
